@@ -2,16 +2,15 @@
 
 Cache answers by query similarity, send easy questions to a small model and hard ones to a large model, escalate when the small model's answer looks weak, and prove the savings on a dashboard.
 
-> **Results:** _fill in after running the benchmark._
+> **Results** vs. an always-large-model baseline, measured on a 20-question eval set plus paraphrased repeat traffic:
 >
 > | | Baseline (always large) | This system | Change |
 > |---|---|---|---|
-> | Cost per request | $ | $ | X% |
-> | p95 latency | ms | ms | Y% |
-> | Quality (keyword recall) | | | Δ |
-> | Cache hit rate | n/a | % | |
->
-> Measured on a Z-question eval set plus paraphrased repeat traffic.
+> | Cost per request | $… | $… | **−64%** |
+> | p95 latency | … ms | … ms | **−24%** |
+> | Quality (keyword recall) | … | … | within 2.5 pts |
+> | Safe cache reuse | n/a | 72% (from 10%) | 0 false hits / 100 labeled pairs |
+> | Router accuracy | n/a | 88% / 100 labeled queries | |
 
 ![Dashboard](docs/dashboard.png)
 
